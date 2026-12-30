@@ -1,0 +1,88 @@
+{
+  "selected": {
+    "motion": 1.0,
+    "curvature": 0.5,
+    "ratios": [
+      1.0490467721925834,
+      1.0092515594218117,
+      0.9895985574666981,
+      1.0002711223826077
+    ],
+    "worst_ratio": 1.0490467721925834,
+    "mean_ratio": 1.0120420028659252
+  },
+  "ranking": [
+    {
+      "motion": 1.0,
+      "curvature": 0.5,
+      "ratios": [
+        1.0490467721925834,
+        1.0092515594218117,
+        0.9895985574666981,
+        1.0002711223826077
+      ],
+      "worst_ratio": 1.0490467721925834,
+      "mean_ratio": 1.0120420028659252
+    },
+    {
+      "motion": 1.0,
+      "curvature": 0.1,
+      "ratios": [
+        1.055043287427742,
+        1.010627397479717,
+        1.0024493233919443,
+        1.0013195323358042
+      ],
+      "worst_ratio": 1.055043287427742,
+      "mean_ratio": 1.017359885158802
+    },
+    {
+      "motion": 4.0,
+      "curvature": 0.1,
+      "ratios": [
+        1.0648095183833928,
+        1.008585219946887,
+        1.0003241355775283,
+        1.0000208036666471
+      ],
+      "worst_ratio": 1.0648095183833928,
+      "mean_ratio": 1.0184349193936137
+    },
+    {
+      "motion": 4.0,
+      "curvature": 0.5,
+      "ratios": [
+        1.0662809981662638,
+        1.0086160942006444,
+        1.0019127713981542,
+        1.000548674809764
+      ],
+      "worst_ratio": 1.0662809981662638,
+      "mean_ratio": 1.0193396346437065
+    }
+  ],
+  "validation_videos": [
+    "basketball",
+    "fernando",
+    "fish1",
+    "gymnastics1",
+    "iceskater2",
+    "road",
+    "soccer1",
+    "zebrafish1"
+  ],
+  "ratio_order": [
+    "copy_feature",
+    "copy_position",
+    "no_curvature_feature",
+    "no_curvature_position"
+  ],
+  "validation_clips": 462,
+  "steps": 2500,
+  "runs": [
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/motion-11",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/motion-22",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/motion-33",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/motion-44"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 31101,
+  "last_seed_inclusive": 31132,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 3,
+    "per_route_anchor_weight": 0.25,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "jerk-32": {"velocity": 32, "observed_only": false, "high_frequency_straightening": true}
+  },
+  "procedure": "Reduce only the shared per-route anchor weight from 1 to 0.25 (effective shortfall coefficient 48 to 12) on fresh seeds. Both final arms retain the pooled relative anchor weight of 3 and the rest of the recipe. Only the treatment uses the weight-32 jerk penalty. Use final checkpoints.",
+  "eligibility": "Require all 32 fresh pairs to clear the unchanged per-seed and mean motion and geometry gates, and strictly lower mean frame-12 feature MAE and position error versus the matched ablation. Only preregister LaSOT for a qualifying candidate. Do not extract or score holdout features during development."
+}

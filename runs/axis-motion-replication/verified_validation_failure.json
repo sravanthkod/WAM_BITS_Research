@@ -1,0 +1,13 @@
+{
+  "seed": 10003,
+  "validation_clips": 61,
+  "validation_videos": 10,
+  "cpu_replay_routed_decoded_motion_fractions": {
+    "matched": 0.5167186260223389,
+    "straightened": 0.25562819838523865
+  },
+  "cpu_replay_routed_motion_ratio_vs_ablation": 0.49471450323563,
+  "required_ratio": 0.5,
+  "holdout_scoring_allowed": false,
+  "source": "runs/axis-motion-replication/10003/validation.json"
+}

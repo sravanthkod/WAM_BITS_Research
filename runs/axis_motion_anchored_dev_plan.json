@@ -1,0 +1,23 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30001,
+  "last_seed_inclusive": 30016,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 750,
+    "paired_learning_rate": 0.0003,
+    "relative_anchor_weight": 1
+  },
+  "candidates": {
+    "full-2": {"velocity": 2, "observed_only": false},
+    "full-8": {"velocity": 8, "observed_only": false},
+    "observed-8": {"velocity": 8, "observed_only": true}
+  },
+  "procedure": "Train a fresh original warm start for each seed. From it, train a single calibrated motion-only adapter with frozen operator and decoder. Use that shared adapter as the starting checkpoint of the matched and straightened arms. Both add the same squared relative drift penalty on routed pooled motion RMS versus the shared adapter on the same training contexts. Use identical minibatches and final updates. The observed-only candidate applies straightening solely within fully contextual observed steps; validation geometry is unchanged.",
+  "eligibility": "On all 16 fresh development seed pairs, require the unchanged overall and routed geometry and motion gates. Require both frame-12 video-and-seed-macro errors to be lower than the matched motion-only ablation. Rank eligible candidates by their worse of the two error ratios against that ablation, using candidate order to break ties. Report copy-last errors as a diagnostic. Do not access LaSOT footage, features or scores."
+}

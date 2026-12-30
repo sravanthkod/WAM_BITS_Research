@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30401,
+  "last_seed_inclusive": 30416,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 1,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "trend-half": {"velocity": 0, "observed_only": false, "trend_strength": 0.5},
+    "trend-full": {"velocity": 0, "observed_only": false, "trend_strength": 1}
+  },
+  "procedure": "After the same fresh warm start and shared calibrated adapter, both treatment and ablation use the identical forecast-aware losses, anchor and update budget with adaptive recurrence and frozen decoder. Both receive zero velocity-loss weight. The treatment alone filters its latent trajectory along the plane spanned by the routed decoder covectors. At each frame from the fourth onward the filter blends the current projected value with the endpoint of a four-sample line fit; all orthogonal latent coordinates are unchanged. Derive the plane from only the first eight observed frozen features. The filter itself reads only states up to the current frame, leaves constant-velocity motion unchanged and is applied consistently to both sides of the training target, the decoded-motion floor and the evaluated representation.",
+  "eligibility": "On 16 fresh development seeds require all unchanged mean and per-seed geometry/motion gates AND strictly lower mean original frame-12 feature MAE and position error versus the filter-off ablation. Rank eligible candidates by the larger endpoint ratio. Report same-representation copy-last. Only an eligible candidate can advance to LaSOT preregistration. Do not access holdout features or scores."
+}

@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local datasets, cached tensors, checkpoints, and logs.
+runs/*
+!runs/*.json
+!runs/*.tsv
+!runs/*.sha256
+!runs/*/
+runs/*/*
+!runs/*/verified*.json
+!runs/*/development_summary.json
+!runs/*/development_comparison.json
+!runs/*/validation_summary.json
+!runs/*/holdout_gate.json
+!runs/*/selection.json
+!runs/axis-motion-replication/holdout_manifest.json

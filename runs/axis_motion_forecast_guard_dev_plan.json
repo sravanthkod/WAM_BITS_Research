@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30201,
+  "last_seed_inclusive": 30216,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 1,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "guarded-24": {"velocity": 24, "observed_only": false},
+    "guarded-48": {"velocity": 48, "observed_only": false}
+  },
+  "procedure": "Keep the previous anchored adaptive-recurrence recipe, including its shared frozen decoder. In the final stage both arms additionally receive frame-12 feature MAE and normalized position error with unit weights. The auxiliary linear position head is fitted once on the training split and is distinct from the unchanged evaluation probe. In the straightened arm remove the projection of the encoder's directional-velocity gradient onto the span of the two minibatch forecast-loss gradients before adding it to the shared gradient. This is a first-order gradient rule before AdamW, not a guarantee about the realized update.",
+  "eligibility": "On all 16 new development seeds, require all original geometry and motion gates and lower original frame-12 feature MAE and position error versus the otherwise identical forecast-aware ablation. Among eligible candidates choose the lowest worst error ratio, breaking ties in candidate order. Report same-representation copy-last. Do not access LaSOT footage, features or scores."
+}

@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30701,
+  "last_seed_inclusive": 30716,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 1,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "jerk-16": {"velocity": 16, "observed_only": false, "high_frequency_straightening": true},
+    "jerk-20": {"velocity": 20, "observed_only": false, "high_frequency_straightening": true}
+  },
+  "procedure": "Repeat the high-frequency straightening comparison with fresh warm starts and only the two intermediate strengths 16 and 20. Weight 24 improved both errors on the earlier development cohort but failed one seed's routed-motion floor; weight 8 did not improve both errors. The shared training stages, normalized whole/routed jerk objective, forecast-gradient guard, ablation, and all evaluation settings are unchanged.",
+  "eligibility": "Require every prior motion and geometry gate and strictly lower mean frame-12 feature MAE and position error than the matched ablation on all 16 new development pairs in aggregate. Rank eligible candidates by the larger endpoint ratio. No LaSOT feature extraction or scoring. Only preregister an eligible candidate."
+}

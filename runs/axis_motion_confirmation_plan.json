@@ -1,0 +1,30 @@
+{
+  "selection": "runs/axis_motion_selection.json",
+  "benchmark": "https://data.votchallenge.net/vot2022/lt/description.json",
+  "maximum_color_archive_bytes": 1000000000,
+  "minimum_holdout_videos": 24,
+  "sources": {
+    "vot": "runs/vot_source",
+    "davis": "runs/davis2017_480p.zip",
+    "segtrack": "runs/segtrackv2.zip",
+    "additional": [
+      "runs/vot_sts_fresh_source",
+      "runs/vot_rgbd_source",
+      "runs/vot_rgbd_velocity_source",
+      "runs/vot_rgbd_direction_source",
+      "runs/vot_rgbd_axis_motion_source"
+    ]
+  },
+  "cohort_rule": "Include all 30 FPS benchmark sequences of at least 50 frames under the archive cap, in ascending color-archive size then name order. Exclude exact case-insensitive names and thumbnail matches to any reference source or earlier accepted holdout video. No exclusions based on model outputs and no expansion after scoring.",
+  "crop_seed": 2022864,
+  "window_stride": 16,
+  "frame_step": 2,
+  "endpoints": ["feature_mae", "position_px"],
+  "frame": 12,
+  "aggregation": "Mean over clips within each video, equally weighted over videos and the four matched seeds",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 4112,
+  "interval": [0.025, 0.975],
+  "comparisons": ["same-representation copy-last", "matched Level 1 without straightening"],
+  "success": "At least 24 screened videos, all locked whole-trajectory and routed geometry/motion gates pass, and the upper endpoint of each paired 95% interval for straightened minus baseline error is below zero for both metrics against both comparators. Resample videos and paired seeds independently and use the same draws across comparisons."
+}

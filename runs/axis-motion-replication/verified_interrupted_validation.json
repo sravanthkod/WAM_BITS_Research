@@ -1,0 +1,20 @@
+{
+  "committed_pairs": 126,
+  "registered_pairs": 384,
+  "complete": false,
+  "holdout_scoring_allowed": false,
+  "routed_motion_floor": 0.5,
+  "routed_motion_failures_in_saved_pairs": {
+    "10003": 0.4947145026259361,
+    "10018": 0.45286177715221093,
+    "10023": 0.3997878009598897,
+    "10067": 0.45086988105460213,
+    "10069": 0.4990378442389765,
+    "10080": 0.48145380326746456,
+    "10087": 0.470644873184497,
+    "10120": 0.4147721505548508
+  },
+  "worst_verified_seed": 10023,
+  "cpu_replay_routed_motion_ratio": 0.3997879140546861,
+  "frozen_decoder_and_operator_verified_for_every_saved_arm": true
+}

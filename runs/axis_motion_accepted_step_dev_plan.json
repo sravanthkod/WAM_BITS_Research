@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30301,
+  "last_seed_inclusive": 30316,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 1,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "accepted-0p75": {"velocity": 1, "observed_only": false, "guard_step_ratio": 0.75},
+    "accepted-1p5": {"velocity": 1, "observed_only": false, "guard_step_ratio": 1.5}
+  },
+  "procedure": "The matched ablation and treatment share the forecast-aware AdamW update, including the motion calibration and anchor, with identical warm starts, batches and update count. The treatment alone then proposes an encoder-only straightening step. Scale its geometry gradient by the AdamW second-moment preconditioner and remove directions that conflict, to first order, with either frame-12 forecast gradient. Cap its norm at the configured multiple of the shared encoder update norm; the velocity value is an on/off indicator, not a loss coefficient. Try full, half, then quarter steps. Accept only if normalized routed velocity change strictly decreases, both training forecast losses rise by no more than 1e-6, routed motion remains at least 98% of the post-AdamW value, and the global decoded-motion floor holds. Rejected proposals restore the shared update. Trial steps do not modify AdamW moments. No LaSOT access.",
+  "eligibility": "On the 16 fresh development seeds require all unchanged per-seed and mean geometry and motion gates, and strictly lower mean frame-12 feature MAE and position error than the matched ablation. Rank eligible candidates by the larger endpoint ratio. Copy-last is diagnostic. Preregister a fresh LaSOT evaluation only if a candidate qualifies."
+}

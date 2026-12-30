@@ -1,0 +1,178 @@
+{
+  "selected": {
+    "motion": 1.0,
+    "velocity": 2.0,
+    "ratios": [
+      0.9852216729075115,
+      0.9944011627767089,
+      0.9774430761066613,
+      0.9735723333847252
+    ],
+    "worst_ratio": 0.9944011627767089,
+    "mean_ratio": 0.9826595612939018,
+    "rank": 8,
+    "min_validation_motion_fraction": 0.7677010297775269,
+    "motion_eligible": true,
+    "velocity_ratios": [
+      0.48714908942408924,
+      0.580936316491239,
+      0.5058378658539382,
+      0.5532163143032585
+    ],
+    "velocity_eligible": true
+  },
+  "ranking": [
+    {
+      "motion": 1.0,
+      "velocity": 2.0,
+      "ratios": [
+        0.9852216729075115,
+        0.9944011627767089,
+        0.9774430761066613,
+        0.9735723333847252
+      ],
+      "worst_ratio": 0.9944011627767089,
+      "mean_ratio": 0.9826595612939018,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7677010297775269,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.48714908942408924,
+        0.580936316491239,
+        0.5058378658539382,
+        0.5532163143032585
+      ],
+      "velocity_eligible": true
+    },
+    {
+      "motion": 1.0,
+      "velocity": 24.0,
+      "ratios": [
+        0.9838849423888325,
+        0.9878994621699703,
+        1.029207240474456,
+        1.0536661964811116
+      ],
+      "worst_ratio": 1.0536661964811116,
+      "mean_ratio": 1.0136644603785927,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7644544243812561,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.40331417569587596,
+        0.436838268340097,
+        0.41416234729302015,
+        0.5841845209605236
+      ],
+      "velocity_eligible": true
+    },
+    {
+      "motion": 1.0,
+      "velocity": 8.0,
+      "ratios": [
+        0.9844105519851156,
+        0.9857357898470747,
+        1.016508574160886,
+        1.0541740524853795
+      ],
+      "worst_ratio": 1.0541740524853795,
+      "mean_ratio": 1.010207242119614,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7455658316612244,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.4049183224371412,
+        0.43250828740418623,
+        0.4561343559710692,
+        0.3833759735824959
+      ],
+      "velocity_eligible": true
+    }
+  ],
+  "validation_videos": [
+    "bear",
+    "crossing",
+    "drift-turn",
+    "elephant",
+    "lucia",
+    "miami-surf",
+    "scooter-gray",
+    "snowboard",
+    "soccerball",
+    "tractor-sand"
+  ],
+  "ratio_order": [
+    "copy_feature",
+    "copy_position",
+    "no_straightening_feature",
+    "no_straightening_position"
+  ],
+  "validation_clips": 61,
+  "steps": 2500,
+  "runs": [
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/velocity-init-11",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/velocity-init-22",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/velocity-init-33",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/velocity-init-44"
+  ],
+  "train_videos": [
+    "bmx-bumps",
+    "boxing-fisheye",
+    "bus",
+    "car-turn",
+    "cat-girl",
+    "color-run",
+    "dance-jump",
+    "dancing",
+    "disc-jockey",
+    "dog-agility",
+    "dog-gooses",
+    "dogs-scale",
+    "flamingo",
+    "hike",
+    "hockey",
+    "horsejump-low",
+    "kite-walk",
+    "koala",
+    "lady-running",
+    "lindy-hop",
+    "longboard",
+    "mallard-fly",
+    "mallard-water",
+    "motocross-bumps",
+    "night-race",
+    "paragliding",
+    "planes-water",
+    "rallye",
+    "rollerblade",
+    "sheep",
+    "skate-park",
+    "stroller",
+    "stunt",
+    "surf",
+    "tennis",
+    "train",
+    "tuk-tuk",
+    "upside-down",
+    "varanus-cage",
+    "walking"
+  ],
+  "probe_videos": [
+    "boat",
+    "breakdance-flare",
+    "classic-car",
+    "drone",
+    "kid-football",
+    "motorbike",
+    "rhino",
+    "schoolgirls",
+    "scooter-board",
+    "swing"
+  ],
+  "train_motion_floor": 0.65,
+  "eval_motion_floor": 0.5,
+  "fixed_decoder_gauge": true,
+  "causal_straightening": true,
+  "max_mean_velocity_ratio": 0.95,
+  "velocity_initialized": true
+}

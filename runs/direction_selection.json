@@ -1,0 +1,241 @@
+{
+  "selected": {
+    "motion": 1.0,
+    "velocity": 48.0,
+    "ratios": [
+      0.987609063082419,
+      0.9896829683053492,
+      0.9870988921041882,
+      1.0016888615732775
+    ],
+    "worst_ratio": 1.0016888615732775,
+    "mean_ratio": 0.9915199462663085,
+    "rank": 8,
+    "min_validation_motion_fraction": 0.7149093747138977,
+    "motion_eligible": true,
+    "velocity_ratios": [
+      0.4896210958058209,
+      0.4550537376420309,
+      0.4812742977414786,
+      0.44562016922875886
+    ],
+    "velocity_eligible": true,
+    "directional_velocity_ratios": [
+      0.6746773606035923,
+      0.564125041059971,
+      0.628013301790577,
+      0.4885181111688563
+    ],
+    "min_directional_motion_vs_ablation": 0.7711670976081612,
+    "directional_eligible": true
+  },
+  "ranking": [
+    {
+      "motion": 1.0,
+      "velocity": 48.0,
+      "ratios": [
+        0.987609063082419,
+        0.9896829683053492,
+        0.9870988921041882,
+        1.0016888615732775
+      ],
+      "worst_ratio": 1.0016888615732775,
+      "mean_ratio": 0.9915199462663085,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7149093747138977,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.4896210958058209,
+        0.4550537376420309,
+        0.4812742977414786,
+        0.44562016922875886
+      ],
+      "velocity_eligible": true,
+      "directional_velocity_ratios": [
+        0.6746773606035923,
+        0.564125041059971,
+        0.628013301790577,
+        0.4885181111688563
+      ],
+      "min_directional_motion_vs_ablation": 0.7711670976081612,
+      "directional_eligible": true
+    },
+    {
+      "motion": 1.0,
+      "velocity": 24.0,
+      "ratios": [
+        0.9851039292911353,
+        0.9936937429475228,
+        1.0205857408451757,
+        1.0189066383579664
+      ],
+      "worst_ratio": 1.0205857408451757,
+      "mean_ratio": 1.0045725128604501,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7342848181724548,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.43764073441331997,
+        0.5836980537272359,
+        0.4934366587946189,
+        0.5910105432438759
+      ],
+      "velocity_eligible": true,
+      "directional_velocity_ratios": [
+        0.435290199487686,
+        0.6222784343203096,
+        0.6797299119307685,
+        0.6379511258565754
+      ],
+      "min_directional_motion_vs_ablation": 0.7816558872085962,
+      "directional_eligible": true
+    },
+    {
+      "motion": 1.0,
+      "velocity": 8.0,
+      "ratios": [
+        0.9834224474412071,
+        0.9821715438633767,
+        1.0259395870819021,
+        1.0484742260921482
+      ],
+      "worst_ratio": 1.0484742260921482,
+      "mean_ratio": 1.0100019511196585,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7791563868522644,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.5417106580802349,
+        0.534497630912713,
+        0.5347941499523927,
+        0.6551115163316822
+      ],
+      "velocity_eligible": true,
+      "directional_velocity_ratios": [
+        0.7008439802413542,
+        0.5757998696803881,
+        0.7268102939505429,
+        0.7098281573394936
+      ],
+      "min_directional_motion_vs_ablation": 0.9304073320504299,
+      "directional_eligible": true
+    },
+    {
+      "motion": 1.0,
+      "velocity": 2.0,
+      "ratios": [
+        0.9774098786868229,
+        0.983275785146426,
+        1.0879781632022647,
+        1.0793906034074683
+      ],
+      "worst_ratio": 1.0879781632022647,
+      "mean_ratio": 1.0320136076107456,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7872461676597595,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.6890345134114998,
+        0.5253018862577623,
+        0.8503841906472733,
+        0.5360267801289885
+      ],
+      "velocity_eligible": false,
+      "directional_velocity_ratios": [
+        0.9945007672390351,
+        0.5374824724411194,
+        1.0210452014884899,
+        0.5782829884307917
+      ],
+      "min_directional_motion_vs_ablation": 1.0675334167883601,
+      "directional_eligible": false
+    }
+  ],
+  "validation_videos": [
+    "bear",
+    "crossing",
+    "drift-turn",
+    "elephant",
+    "lucia",
+    "miami-surf",
+    "scooter-gray",
+    "snowboard",
+    "soccerball",
+    "tractor-sand"
+  ],
+  "ratio_order": [
+    "copy_feature",
+    "copy_position",
+    "no_straightening_feature",
+    "no_straightening_position"
+  ],
+  "validation_clips": 61,
+  "steps": 2500,
+  "runs": [
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/direction-11",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/direction-22",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/direction-33",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/direction-44"
+  ],
+  "train_videos": [
+    "bmx-bumps",
+    "boxing-fisheye",
+    "bus",
+    "car-turn",
+    "cat-girl",
+    "color-run",
+    "dance-jump",
+    "dancing",
+    "disc-jockey",
+    "dog-agility",
+    "dog-gooses",
+    "dogs-scale",
+    "flamingo",
+    "hike",
+    "hockey",
+    "horsejump-low",
+    "kite-walk",
+    "koala",
+    "lady-running",
+    "lindy-hop",
+    "longboard",
+    "mallard-fly",
+    "mallard-water",
+    "motocross-bumps",
+    "night-race",
+    "paragliding",
+    "planes-water",
+    "rallye",
+    "rollerblade",
+    "sheep",
+    "skate-park",
+    "stroller",
+    "stunt",
+    "surf",
+    "tennis",
+    "train",
+    "tuk-tuk",
+    "upside-down",
+    "varanus-cage",
+    "walking"
+  ],
+  "probe_videos": [
+    "boat",
+    "breakdance-flare",
+    "classic-car",
+    "drone",
+    "kid-football",
+    "motorbike",
+    "rhino",
+    "schoolgirls",
+    "scooter-board",
+    "swing"
+  ],
+  "train_motion_floor": 0.65,
+  "eval_motion_floor": 0.5,
+  "fixed_decoder_gauge": true,
+  "causal_straightening": true,
+  "max_mean_velocity_ratio": 0.95,
+  "velocity_initialized": true,
+  "directional_motion": true
+}

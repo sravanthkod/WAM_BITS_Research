@@ -1,0 +1,50 @@
+{
+  "11": {
+    "original_curvature": {
+      "decoded_step_rms": 0.0498766154050827,
+      "latent_step_rms": 0.17038820683956146,
+      "curvature_deg": 105.9361801147461
+    },
+    "motion_curvature": {
+      "decoded_step_rms": 0.41989341378211975,
+      "latent_step_rms": 1.597277045249939,
+      "curvature_deg": 110.15702819824219
+    }
+  },
+  "22": {
+    "original_curvature": {
+      "decoded_step_rms": 0.04831226170063019,
+      "latent_step_rms": 0.17315267026424408,
+      "curvature_deg": 105.59278869628906
+    },
+    "motion_curvature": {
+      "decoded_step_rms": 0.4119851589202881,
+      "latent_step_rms": 1.2641148567199707,
+      "curvature_deg": 109.98394775390625
+    }
+  },
+  "33": {
+    "original_curvature": {
+      "decoded_step_rms": 0.04793413355946541,
+      "latent_step_rms": 0.17553108930587769,
+      "curvature_deg": 105.35798645019531
+    },
+    "motion_curvature": {
+      "decoded_step_rms": 0.39363211393356323,
+      "latent_step_rms": 1.6999117136001587,
+      "curvature_deg": 109.8646240234375
+    }
+  },
+  "44": {
+    "original_curvature": {
+      "decoded_step_rms": 0.04436531290411949,
+      "latent_step_rms": 0.16320671141147614,
+      "curvature_deg": 104.79243469238281
+    },
+    "motion_curvature": {
+      "decoded_step_rms": 0.40324047207832336,
+      "latent_step_rms": 1.385656476020813,
+      "curvature_deg": 109.1006088256836
+    }
+  }
+}

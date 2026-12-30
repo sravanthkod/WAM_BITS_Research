@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30801,
+  "last_seed_inclusive": 30816,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 3,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "jerk-24": {"velocity": 24, "observed_only": false, "high_frequency_straightening": true},
+    "jerk-32": {"velocity": 32, "observed_only": false, "high_frequency_straightening": true}
+  },
+  "procedure": "Fresh warm starts, shared calibrated anchors and the prior whole/routed high-frequency penalty. In every final arm increase the multiplier on squared relative routed RMS drift from the shared same-seed anchor from 1 to 3 (effective coefficient 144 for drift only). Keep the original per-axis shortfall, teacher calibration, forecast-gradient guard, adaptive recurrence, frozen decoder and evaluation settings. The matched ablation gets the same stronger anchor with zero high-frequency penalty. Compare weight 24, which previously improved both errors but failed the routed-motion floor, and weight 32 under the stronger anchor.",
+  "eligibility": "On all 16 fresh development pairs require every original mean and per-seed motion and geometry gate and strictly lower mean frame-12 feature MAE and position error than the matched ablation. Rank qualifying candidates by their larger endpoint ratio. Only preregister LaSOT for a qualifying candidate; do not extract holdout features or score LaSOT during development."
+}

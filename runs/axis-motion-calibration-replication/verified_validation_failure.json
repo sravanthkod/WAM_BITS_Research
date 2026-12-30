@@ -1,0 +1,21 @@
+{
+  "seed": 20008,
+  "validation_clips": 61,
+  "validation_videos": 10,
+  "cpu_replay_routed_decoded_motion_fractions": {
+    "matched": 0.6653848886489868,
+    "straightened": 0.24899932742118835
+  },
+  "cpu_replay_routed_motion_ratio_vs_ablation": 0.37421848868068297,
+  "required_ratio": 0.5,
+  "holdout_scoring_allowed": false,
+  "snapshot_verified_pairs": 15,
+  "registered_pairs": 384,
+  "snapshot_routed_motion_failures": [
+    {
+      "seed": 20008,
+      "routed_motion_ratio": 0.3742183433245465
+    }
+  ],
+  "source": "runs/axis-motion-calibration-replication/20008/validation.json"
+}

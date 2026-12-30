@@ -1,0 +1,42 @@
+{
+  "verified_pairs": 4,
+  "registered_pairs": 384,
+  "seeds": [
+    {
+      "seed": 20001,
+      "routed_motion_ratio": 0.9009365709645207,
+      "minimum_overall_motion_fraction": 1.8344205617904663,
+      "overall_velocity_ratio": 0.37468894831229504,
+      "routed_velocity_ratio": 0.4000683239527594,
+      "failed_per_seed_gates": []
+    },
+    {
+      "seed": 20002,
+      "routed_motion_ratio": 0.8142860602627566,
+      "minimum_overall_motion_fraction": 1.4967310428619385,
+      "overall_velocity_ratio": 0.37629561796585564,
+      "routed_velocity_ratio": 0.4366551989339515,
+      "failed_per_seed_gates": []
+    },
+    {
+      "seed": 20003,
+      "routed_motion_ratio": 0.8560040919885361,
+      "minimum_overall_motion_fraction": 1.4312043190002441,
+      "overall_velocity_ratio": 0.36416416540085556,
+      "routed_velocity_ratio": 0.45795202566049303,
+      "failed_per_seed_gates": []
+    },
+    {
+      "seed": 20004,
+      "routed_motion_ratio": 0.9290710800461491,
+      "minimum_overall_motion_fraction": 1.5604757070541382,
+      "overall_velocity_ratio": 0.5794681981049468,
+      "routed_velocity_ratio": 0.7139360951044825,
+      "failed_per_seed_gates": []
+    }
+  ],
+  "irreversible_per_seed_gate_failure": false,
+  "cpu_replay_seed": 20002,
+  "cpu_replay_routed_motion_ratio": 0.8142859678261423,
+  "holdout_scoring_authorized": false
+}

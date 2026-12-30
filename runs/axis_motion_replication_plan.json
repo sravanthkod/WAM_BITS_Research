@@ -1,0 +1,62 @@
+{
+  "status": "local preregistration before training replication seeds or extracting holdout features",
+  "pilot_per_video": "runs/axis_motion_lt_test.json",
+  "pilot_confirmation": "runs/axis_motion_confirmation.json",
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "inference_protocol": "runs/axis_motion_confirmation_plan.json",
+  "matched_seed_pairs": 384,
+  "first_seed": 10001,
+  "last_seed_inclusive": 10384,
+  "gpu_limit": 4,
+  "holdout_videos": 384,
+  "holdout": {
+    "benchmark": "LaSOT Protocol II test and LaSOT-extension Protocol III",
+    "paper": "https://arxiv.org/abs/2009.03465",
+    "ordered_candidate_manifest": "runs/axis_motion_replication_candidates.tsv",
+    "candidates": [
+      {
+        "list": "https://hengfan2010.github.io/projects/LaSOT/testing_set.txt",
+        "sequences": 280,
+        "sorted_ids_sha256": "bd1b390c17fcc19bd6d0b7e738b56a3854e1f38489008f8ee361339646c1da2c",
+        "archive_repository": "l-lt/LaSOT",
+        "archive_revision": "a97464600e8c1ab91eb91a47332a20732830585e"
+      },
+      {
+        "list": "https://hengfan2010.github.io/projects/LaSOT/extension_testing_set.txt",
+        "sequences": 150,
+        "sorted_ids_sha256": "6ec9bb2ecb5b87158ec7281c758f0084deaddfdedd317c88178ba9571c90a618",
+        "archive_repository": "l-lt/LaSOT-ext",
+        "archive_revision": "92dc7d9ac62c36db7dce03506e210dd8b919ae9c"
+      }
+    ],
+    "order": "Sort pooled sequence IDs by ascending SHA-256 hex of the UTF-8 string 'world-equation-replication-v1:' followed by the ID, then ID to break ties. Verify list checksums after sorting IDs lexicographically and appending one LF per ID.",
+    "screen": "Use the first 384 candidates in that order with at least one valid annotated window; exclude source-ID matches when available, case-insensitive sequence name matches and matches under the existing thumbnail rule against prior sources and earlier accepted candidates. Include prior VOT LT as well as all prior DAVIS, SegTrack, VOT ST/STS and RGB-D sources. Freeze the accepted manifest and exclusions before holdout feature extraction. If fewer than 384 qualify, there is no confirmatory readout under this plan.",
+    "windows": "Use every eligible window, stride 16 source frames, 12 frames sampled every two source frames at 30 fps, crop and jitter as in the prior confirmation. Treat full occlusion or out-of-view annotations as absent boxes. Score only windows with valid boxes at all sampled frames. Keep the 32x32-equivalent crop position units."
+  },
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "warm_start": "One fresh same-seed weight-zero causal velocity-initialized rank-8 checkpoint per seed, trained for 2500 updates using the original fixed decoder gauge and global motion floor.",
+    "paired_adapters": "From that checkpoint, train both adapters for 2500 updates each on the same seed and minibatch stream, with the recurrence and decoder frozen. Keep the train-only projection, frozen backbone, probe split, router, optimizer, and all losses fixed.",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "routed_teacher_rms_target": 0.75,
+    "straightening_weight_by_arm": {"matched": 0, "straightened": 8},
+    "checkpoint_rule": "Use only the final update; no tuning, early stopping, seed filtering or replacement. Retry technical interruptions only with the same seed and full recipe."
+  },
+  "validation_and_holdout_gates": {
+    "minimum_overall_decoded_motion_fraction_of_teacher_in_every_arm": 0.5,
+    "minimum_routed_decoded_motion_fraction_of_ablation_in_every_pair": 0.5,
+    "maximum_mean_velocity_change_ratio_overall_and_routed": 0.95,
+    "every_seed_velocity_change_ratio_overall_and_routed_must_be_below": 1,
+    "require_nonempty_routed_directions": true
+  },
+  "decision": "Require all 384 seed pairs and all 384 videos. Apply the unchanged overall geometry, directional geometry and decoded-motion gates on the locked validation split and independently on the holdout, including their worst-seed requirements. If validation fails, stop before scoring the holdout. For success all gates must pass and all four paired two-sided 95% intervals for straightened minus baseline error must have an upper bound below zero. Use the two original frame-12 video-macro endpoints, same-representation copy-last and matched ablation, independently resampling videos and seeds with shared draws as in the prior confirmation. Do not stop early, expand the sample, or pool the earlier holdouts into the primary analysis.",
+  "sizing": {
+    "joint_power_target": 0.8,
+    "simulation_draws": 200000,
+    "simulation_seed": 410267,
+    "alternative": "Observed four paired mean differences from the 31-video VOT LT confirmation.",
+    "covariance": "Use raw seed-mean and video-mean covariance matrices plus the residual seed-by-video covariance divided by the crossed sample size. Raw marginal estimates retain some interaction variation and are used deliberately to avoid treating a negative video variance estimate as zero. For the interval proxy use three times the interaction contribution to allow for crossed resampling. Power is conditional on all gates passing.",
+    "sensitivity": ["half observed effect", "twice estimated seed covariance"]
+  }
+}

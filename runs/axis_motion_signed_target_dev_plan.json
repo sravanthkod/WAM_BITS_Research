@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30501,
+  "last_seed_inclusive": 30516,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 1,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "signed-8": {"velocity": 8, "observed_only": false, "signed_teacher_velocity": true},
+    "signed-24": {"velocity": 24, "observed_only": false, "signed_teacher_velocity": true}
+  },
+  "procedure": "Use fresh same-seed shared anchors, the unchanged matched forecast-aware objectives, an adaptive recurrence and a frozen decoder in every arm. Only the tested arm adds a signed piecewise-constant velocity loss. Average the frozen training feature states with a causal four-frame window. On the observed-context routed axes, derive separate signed endpoint velocities for frames 4–8 and 8–12. Weight each axis-segment by the absolute error advantage of its line fit over copying the segment start, excluding static segments and net speed below one quarter of the segment RMS. Regress decoded velocities to these signed targets with smooth L1, normalized by smoothed teacher step RMS floored at 0.05. Training labels may use future teacher frames; inference, evaluation routing, and the held-out targets are unchanged.",
+  "eligibility": "Over all 16 fresh development pairs require every existing overall and routed motion and geometry gate and strictly lower mean frame-12 feature MAE and position error versus the motion-only matched ablation. Rank eligible candidates by the larger endpoint ratio; score same-representation copy-last as a diagnostic. No LaSOT materials may be accessed or scored. Preregister its evaluation only if a candidate qualifies."
+}

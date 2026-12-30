@@ -1,0 +1,23 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30101,
+  "last_seed_inclusive": 30116,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 1,
+    "adapt_warm_operator": true
+  },
+  "candidates": {
+    "full-8": {"velocity": 8, "observed_only": false},
+    "full-24": {"velocity": 24, "observed_only": false}
+  },
+  "procedure": "Same anchored matched pretraining and losses as the frozen-operator development experiment. In the final stage both arms update the same 173-parameter recurrence architecture along with the adapter and keep the shared decoder frozen. Give both arms the same longer update budget and learning rate, and use the final weights. Only the straightened arms receive the directional velocity penalty.",
+  "eligibility": "On all 16 new development seeds, require every unchanged geometry and motion gate and lower original frame-12 feature MAE and position error versus the matched adaptive-operator ablation. Among eligible candidates choose the lowest worst error ratio, breaking ties in candidate order. Report copy-last as a diagnostic. Do not access LaSOT footage, features or scores."
+}

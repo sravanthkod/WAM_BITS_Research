@@ -1,0 +1,242 @@
+{
+  "selected": {
+    "motion": 1.0,
+    "velocity": 8.0,
+    "ratios": [
+      0.984857183008464,
+      0.9863761061798366,
+      0.9898669739177777,
+      0.9726918499148209
+    ],
+    "worst_ratio": 0.9898669739177777,
+    "mean_ratio": 0.9834480282552248,
+    "rank": 8,
+    "min_validation_motion_fraction": 1.1491822004318237,
+    "motion_eligible": true,
+    "velocity_ratios": [
+      0.43654311027290327,
+      0.3921380298518166,
+      0.41573037501301596,
+      0.3661010877177341
+    ],
+    "velocity_eligible": true,
+    "directional_velocity_ratios": [
+      0.4362754517560202,
+      0.506602515152733,
+      0.4389342871046611,
+      0.3915906781286971
+    ],
+    "min_directional_motion_vs_ablation": 0.5860806184847622,
+    "directional_eligible": true
+  },
+  "ranking": [
+    {
+      "motion": 1.0,
+      "velocity": 8.0,
+      "ratios": [
+        0.984857183008464,
+        0.9863761061798366,
+        0.9898669739177777,
+        0.9726918499148209
+      ],
+      "worst_ratio": 0.9898669739177777,
+      "mean_ratio": 0.9834480282552248,
+      "rank": 8,
+      "min_validation_motion_fraction": 1.1491822004318237,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.43654311027290327,
+        0.3921380298518166,
+        0.41573037501301596,
+        0.3661010877177341
+      ],
+      "velocity_eligible": true,
+      "directional_velocity_ratios": [
+        0.4362754517560202,
+        0.506602515152733,
+        0.4389342871046611,
+        0.3915906781286971
+      ],
+      "min_directional_motion_vs_ablation": 0.5860806184847622,
+      "directional_eligible": true
+    },
+    {
+      "motion": 1.0,
+      "velocity": 24.0,
+      "ratios": [
+        0.9870470222534468,
+        0.990029616382142,
+        0.9646214861325084,
+        0.940215398119428
+      ],
+      "worst_ratio": 0.990029616382142,
+      "mean_ratio": 0.9704783807218813,
+      "rank": 8,
+      "min_validation_motion_fraction": 1.0418391227722168,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.5361072018283769,
+        0.5413758234434786,
+        0.5062436275009782,
+        0.5400576430002257
+      ],
+      "velocity_eligible": false,
+      "directional_velocity_ratios": [
+        0.5583019071855823,
+        0.6365674633932553,
+        0.5175995239646329,
+        0.5028255812184697
+      ],
+      "min_directional_motion_vs_ablation": 0.48707008849823613,
+      "directional_eligible": false
+    },
+    {
+      "motion": 1.0,
+      "velocity": 48.0,
+      "ratios": [
+        0.9864587734398292,
+        0.9917833629820925,
+        0.9681809380739189,
+        0.9343340252763972
+      ],
+      "worst_ratio": 0.9917833629820925,
+      "mean_ratio": 0.9701892749430594,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.9686906933784485,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.5083186654162727,
+        0.4948405198705986,
+        0.4614678595048988,
+        0.5155603116043836
+      ],
+      "velocity_eligible": false,
+      "directional_velocity_ratios": [
+        0.5164517606140119,
+        0.5653900477117316,
+        0.4564842158759561,
+        0.5619341219490294
+      ],
+      "min_directional_motion_vs_ablation": 0.4114691286565865,
+      "directional_eligible": false
+    },
+    {
+      "motion": 1.0,
+      "velocity": 2.0,
+      "ratios": [
+        0.9838317135394272,
+        0.9834543829573423,
+        1.016635867679977,
+        0.9820594057155907
+      ],
+      "worst_ratio": 1.016635867679977,
+      "mean_ratio": 0.9914953424730844,
+      "rank": 8,
+      "min_validation_motion_fraction": 1.8530592918395996,
+      "motion_eligible": true,
+      "velocity_ratios": [
+        0.974399436890341,
+        0.9583329346965762,
+        0.9384871043186752,
+        0.94243456293563
+      ],
+      "velocity_eligible": false,
+      "directional_velocity_ratios": [
+        0.9654760917287281,
+        0.9999342600088419,
+        0.9026578314293227,
+        0.9048547119436169
+      ],
+      "min_directional_motion_vs_ablation": 1.0227850552039122,
+      "directional_eligible": true
+    }
+  ],
+  "validation_videos": [
+    "bear",
+    "crossing",
+    "drift-turn",
+    "elephant",
+    "lucia",
+    "miami-surf",
+    "scooter-gray",
+    "snowboard",
+    "soccerball",
+    "tractor-sand"
+  ],
+  "ratio_order": [
+    "copy_feature",
+    "copy_position",
+    "no_straightening_feature",
+    "no_straightening_position"
+  ],
+  "validation_clips": 61,
+  "steps": 2500,
+  "runs": [
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/axis-motion-11",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/axis-motion-22",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/axis-motion-33",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/axis-motion-44"
+  ],
+  "train_videos": [
+    "bmx-bumps",
+    "boxing-fisheye",
+    "bus",
+    "car-turn",
+    "cat-girl",
+    "color-run",
+    "dance-jump",
+    "dancing",
+    "disc-jockey",
+    "dog-agility",
+    "dog-gooses",
+    "dogs-scale",
+    "flamingo",
+    "hike",
+    "hockey",
+    "horsejump-low",
+    "kite-walk",
+    "koala",
+    "lady-running",
+    "lindy-hop",
+    "longboard",
+    "mallard-fly",
+    "mallard-water",
+    "motocross-bumps",
+    "night-race",
+    "paragliding",
+    "planes-water",
+    "rallye",
+    "rollerblade",
+    "sheep",
+    "skate-park",
+    "stroller",
+    "stunt",
+    "surf",
+    "tennis",
+    "train",
+    "tuk-tuk",
+    "upside-down",
+    "varanus-cage",
+    "walking"
+  ],
+  "probe_videos": [
+    "boat",
+    "breakdance-flare",
+    "classic-car",
+    "drone",
+    "kid-football",
+    "motorbike",
+    "rhino",
+    "schoolgirls",
+    "scooter-board",
+    "swing"
+  ],
+  "train_motion_floor": 0.65,
+  "eval_motion_floor": 0.5,
+  "causal_straightening": true,
+  "max_mean_velocity_ratio": 0.95,
+  "velocity_initialized": true,
+  "directional_motion": true,
+  "frozen_heads": true,
+  "directional_motion_weight": 48.0
+}

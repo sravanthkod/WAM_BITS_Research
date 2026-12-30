@@ -1,0 +1,17 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "development_warm_starts": "runs/axis-motion-replication",
+  "matched_seed_pairs": 32,
+  "first_seed": 10001,
+  "last_seed_inclusive": 10032,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "straightening_weight_by_arm": {"matched": 0, "straightened": 8},
+    "calibrate_routed_motion": true
+  },
+  "comparison": "Ordered prefix of the previous replication seeds. Reuse the identical same-seed warm-start weights, projection, training/probe/validation data, optimizer, minibatches and update count. Both new arms add squared deviation of the minibatch pooled decoded-to-teacher RMS ratio from 0.75, with no contribution for empty routing masks. Keep the per-axis shortfall loss. Only the straightened arm uses velocity weight 8.",
+  "development_success": "Pass every original validation gate over the 32 pairs, have fewer failures of the routed-motion ratio than before, and keep median absolute routed motion of the straightened arm at least as high as before. Record both original frame-12 forecasting endpoints for the straightened arm, matched ablation and same-representation copy-last. No holdout access or scoring."
+}

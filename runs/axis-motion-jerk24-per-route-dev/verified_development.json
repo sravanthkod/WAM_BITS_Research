@@ -1,0 +1,31 @@
+{
+  "verified_development_pairs": 32,
+  "validation_passed": true,
+  "minimum_whole_motion_vs_teacher": 1.1207399368286133,
+  "minimum_routed_motion_vs_matched": 0.534937376015954,
+  "worst_routed_motion_seed": 31225,
+  "mean_whole_geometry_ratio": 0.7443317678329094,
+  "max_whole_geometry_ratio": 0.9606129583068725,
+  "mean_routed_geometry_ratio": 0.7298341693199298,
+  "max_routed_geometry_ratio": 0.9384882514260798,
+  "worst_routed_geometry_seed": 31222,
+  "frame12_jerk24": [
+    1.4601895900443196,
+    7.084368138387799
+  ],
+  "frame12_matched": [
+    1.3912962324917317,
+    6.777938031218946
+  ],
+  "frame12_copy_last": [
+    1.502776214107871,
+    7.265692970156669
+  ],
+  "frame12_ratios_vs_matched": [
+    1.0495173895707341,
+    1.0452099304770044
+  ],
+  "verified_frozen_decoders": 64,
+  "lasot_preregistration_eligible": false,
+  "locked_manifest_sha256": "404646f64ca700e8692e8c6e4160fa94ddeb7ebdfee2cbfc423d40137d4ba301"
+}

@@ -1,0 +1,6 @@
+{
+  "registered_pairs_completed": 384,
+  "validation_passed": false,
+  "holdout_scoring_allowed": false,
+  "validation_report": "runs/axis-motion-jerk-strong-anchor-replication/development_summary.json"
+}

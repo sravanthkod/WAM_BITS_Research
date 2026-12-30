@@ -1,0 +1,160 @@
+{
+  "pilot_seeds": 4,
+  "pilot_videos": 31,
+  "contrast_order": [
+    "same-representation copy-last: feature_mae",
+    "same-representation copy-last: position_px",
+    "matched Level 1 without straightening: feature_mae",
+    "matched Level 1 without straightening: position_px"
+  ],
+  "observed_differences": [
+    -0.023505385844938217,
+    -0.10829787100515058,
+    -0.00871022766636264,
+    -0.047691856661150535
+  ],
+  "seed_mean_sd": [
+    0.006865128938504189,
+    0.06415320616182305,
+    0.025658345204543024,
+    0.21642013444381913
+  ],
+  "video_mean_sd": [
+    0.009086068006188143,
+    0.05399353303364307,
+    0.03254677155892754,
+    0.20813537418448114
+  ],
+  "interaction_sd": [
+    0.004723931531905338,
+    0.048484657358804806,
+    0.06918048535837928,
+    0.4353324106801093
+  ],
+  "unconstrained_seed_variance": [
+    4.641013956428348e-05,
+    0.00403980282860909,
+    0.0005039655317186917,
+    0.040724309825307996
+  ],
+  "unconstrained_video_variance": [
+    7.697774953354339e-05,
+    0.0023276111096549295,
+    -0.0001371925496962182,
+    -0.0040582429602248615
+  ],
+  "chosen": {
+    "matched_seeds": 384,
+    "videos": 384,
+    "joint_power": 0.86504,
+    "per_comparison_power": [
+      1.0,
+      1.0,
+      0.983005,
+      0.871985
+    ]
+  },
+  "sensitivity": {
+    "four_pilot_seeds": {
+      "matched_seeds": 4,
+      "videos": 384,
+      "joint_power": 0.05419,
+      "per_comparison_power": [
+        1.0,
+        0.91859,
+        0.093355,
+        0.062
+      ]
+    },
+    "half_observed_effect": {
+      "matched_seeds": 384,
+      "videos": 384,
+      "joint_power": 0.261395,
+      "per_comparison_power": [
+        1.0,
+        1.0,
+        0.53083,
+        0.33619
+      ]
+    },
+    "double_seed_covariance": {
+      "matched_seeds": 384,
+      "videos": 384,
+      "joint_power": 0.69838,
+      "per_comparison_power": [
+        1.0,
+        1.0,
+        0.935775,
+        0.708745
+      ]
+    }
+  },
+  "alternatives": [
+    {
+      "matched_seeds": 64,
+      "videos": 384,
+      "joint_power": 0.35307,
+      "per_comparison_power": [
+        1.0,
+        1.0,
+        0.65797,
+        0.36493
+      ]
+    },
+    {
+      "matched_seeds": 128,
+      "videos": 384,
+      "joint_power": 0.564295,
+      "per_comparison_power": [
+        1.0,
+        1.0,
+        0.86286,
+        0.57627
+      ]
+    },
+    {
+      "matched_seeds": 192,
+      "videos": 384,
+      "joint_power": 0.69405,
+      "per_comparison_power": [
+        1.0,
+        1.0,
+        0.93359,
+        0.70486
+      ]
+    },
+    {
+      "matched_seeds": 256,
+      "videos": 384,
+      "joint_power": 0.77579,
+      "per_comparison_power": [
+        1.0,
+        1.0,
+        0.962255,
+        0.78527
+      ]
+    },
+    {
+      "matched_seeds": 288,
+      "videos": 384,
+      "joint_power": 0.80535,
+      "per_comparison_power": [
+        1.0,
+        1.0,
+        0.97004,
+        0.814155
+      ]
+    },
+    {
+      "matched_seeds": 320,
+      "videos": 384,
+      "joint_power": 0.829025,
+      "per_comparison_power": [
+        1.0,
+        1.0,
+        0.97597,
+        0.83688
+      ]
+    }
+  ]
+}

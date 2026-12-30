@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30601,
+  "last_seed_inclusive": 30616,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 1,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "jerk-8": {"velocity": 8, "observed_only": false, "high_frequency_straightening": true},
+    "jerk-24": {"velocity": 24, "observed_only": false, "high_frequency_straightening": true}
+  },
+  "procedure": "Train the same matched forecast-aware stages with a shared initial adapter, frozen decoder, adaptive recurrence, routed calibration, and motion anchor. Only the treatment penalizes changes in latent acceleration (second differences of velocities / third differences of positions) over the full-history region. Normalize squared jerk by velocity energy; take the mean of that penalty over the whole latent trajectory and over the observed-context routed covectors. Keep the existing guard that projects the geometry gradient away from the two frame-12 training forecast gradients. Keep the original evaluation protocol and measure actual acceleration-based geometry for eligibility, not jerk. No evaluation data enters training.",
+  "eligibility": "On all 16 fresh development seeds require every unchanged overall and routed motion and geometry gate, plus strictly lower original frame-12 feature MAE and position error than the matched ablation. Rank eligible candidates by the larger endpoint ratio. Copy-last is diagnostic. Preregister LaSOT only if a candidate qualifies; do not use its features or scores for development."
+}

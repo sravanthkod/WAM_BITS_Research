@@ -1,0 +1,39 @@
+{
+  "status": "local preregistration after development and before fresh-seed training or holdout feature extraction",
+  "development_plan": "runs/axis_motion_calibration_dev_plan.json",
+  "development_result": "runs/axis-motion-calibration-dev/development_comparison.json",
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "inference_protocol": "runs/axis_motion_confirmation_plan.json",
+  "matched_seed_pairs": 384,
+  "first_seed": 20001,
+  "last_seed_inclusive": 20384,
+  "gpu_limit": 4,
+  "holdout_videos": 384,
+  "holdout": {
+    "locked_manifest": "runs/axis-motion-replication/holdout_manifest.json",
+    "locked_manifest_sha256": "404646f64ca700e8692e8c6e4160fa94ddeb7ebdfee2cbfc423d40137d4ba301",
+    "eligible_windows": 53390,
+    "provenance": "Use the existing overlap-screened LaSOT cohort, chosen without model scores and never encoded or forecast-scored. The original replication's failed validation did not open this holdout.",
+    "windows": "All 53390 locked windows; same 30 FPS inputs, stride 16, frame step 2, crop, and original frame-12 shared feature MAE and 32x32-equivalent position error. Equal weight per video and per matched seed."
+  },
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "warm_start": "Train one new causal velocity-initialized rank-8, weight-zero warm start for 2500 updates per seed, with the original fixed decoder gauge and global motion floor.",
+    "paired_adapters": "Freeze the same decoder and recurrence in both arms. Use the identical same-seed warm start and minibatch stream; train both adapters for 2500 updates and use the final checkpoints. Keep the train-only projection, frozen backbone, probe, router, optimizer, and all other losses unchanged.",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "straightening_weight_by_arm": {"matched": 0, "straightened": 8},
+    "calibrate_routed_motion": true,
+    "calibration": "In both arms add (pooled decoded-to-teacher routed RMS ratio minus 0.75)^2 to the existing per-axis shortfall, all at weight 48. Compute the pooled ratio over all routed axes, observed time steps and clips in the minibatch. Empty routing masks contribute zero.",
+    "checkpoint_rule": "No tuning, early stopping, dropped seeds, or replacements. Retry a technical failure only with the same seed and recipe."
+  },
+  "validation_and_holdout_gates": {
+    "minimum_overall_decoded_motion_fraction_of_teacher_in_every_arm": 0.5,
+    "minimum_routed_decoded_motion_fraction_of_ablation_in_every_pair": 0.5,
+    "maximum_mean_velocity_change_ratio_overall_and_routed": 0.95,
+    "every_seed_velocity_change_ratio_overall_and_routed_must_be_below": 1,
+    "require_nonempty_routed_directions": true
+  },
+  "decision": "Complete all 384 fresh pairs. Apply all unchanged gates to the original video-disjoint DAVIS validation split; do not extract or score any holdout features unless every validation gate passes. Then require all 384 locked LaSOT videos and repeat the same gates on the holdout. For forecast success the upper endpoint of each paired two-sided 95% interval for straightened minus baseline error must be below zero on both original endpoints against both same-representation copy-last and the matched motion-only ablation. Use the same 10000 paired bootstrap draws over seeds and videos, shared across comparisons, as the original inference protocol. Do not alter the cohort, endpoints, checkpoints or sample count after scoring.",
+  "sample_size_basis": "Fixed at the previous design's sample size for an independent evaluation, not an estimate of power for the calibrated procedure. This change increased both development forecast errors versus the matched ablation; no new holdout effect size or power is claimed."
+}

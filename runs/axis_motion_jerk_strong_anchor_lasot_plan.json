@@ -1,0 +1,47 @@
+{
+  "status": "local preregistration before prospective seed training and holdout feature extraction",
+  "development_plan": "runs/axis_motion_jerk_strong_anchor_dev_plan.json",
+  "development_result": "runs/axis-motion-jerk-strong-anchor-dev/development_summary.json",
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "inference_protocol": "runs/axis_motion_confirmation_plan.json",
+  "matched_seed_pairs": 384,
+  "first_seed": 40001,
+  "last_seed_inclusive": 40384,
+  "gpu_limit": 4,
+  "holdout_videos": 384,
+  "holdout": {
+    "locked_manifest": "runs/axis-motion-replication/holdout_manifest.json",
+    "locked_manifest_sha256": "404646f64ca700e8692e8c6e4160fa94ddeb7ebdfee2cbfc423d40137d4ba301",
+    "eligible_windows": 53390,
+    "windows": "All 53,390 fixed windows at 30 FPS, same 16-source-frame stride, two-frame sampling, jittered observed-box crops and absent-box policy as previously locked. No replacement or expansion. The screened cohort was never encoded or forecast-scored."
+  },
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 3,
+    "adapt_warm_operator": true,
+    "forecast_guard": true,
+    "checkpoint_rule": "One new same-seed 2500-update causal rank-8 warm start with velocity weight zero. Fit one 2500-update shared motion-calibrated anchor. Then fit both arms from that anchor on the same minibatch stream, with frozen decoder, adaptive recurrence and the fixed 1500-update budget. Only the specified jerk penalty differs. Use the final checkpoint; no tuning, early stopping, seed replacement or filtering. Retry technical failures only with the same seed and recipe."
+  },
+  "candidates": {
+    "jerk-32": {"velocity": 32, "observed_only": false, "high_frequency_straightening": true}
+  },
+  "arms": {
+    "matched": {"velocity": 0, "checkpoint": "matched.pt"},
+    "straightened": {"candidate": "jerk-32", "checkpoint": "jerk-32.pt"}
+  },
+  "validation_and_holdout_gates": {
+    "minimum_overall_decoded_motion_fraction_of_teacher_in_every_arm": 0.5,
+    "minimum_routed_decoded_motion_fraction_of_ablation_in_every_pair": 0.5,
+    "maximum_mean_velocity_change_ratio_overall_and_routed": 0.95,
+    "every_seed_velocity_change_ratio_overall_and_routed_must_be_below": 1,
+    "require_nonempty_routed_directions": true
+  },
+  "decision": "Use only jerk-32 and its paired zero-jerk ablation for all 384 fresh seeds. Require all registered seed pairs and every original geometry and motion gate on locked DAVIS validation before any LaSOT feature extraction or scoring. Do not drop failing seeds. Independently require the same gates on all 384 held-out videos. Success also requires all four paired two-sided 95% confidence intervals for straightened minus baseline error to have upper endpoint below zero: frame-12 shared feature MAE and 32x32-equivalent object-position error against the same-representation copy-last and matched ablation. Use the original video-macro averaging and 10000 paired bootstrap draws over videos and seeds, shared across comparisons. Do not pool any development or earlier holdout results.",
+  "sample_size_basis": "Fixed resource budget from the preceding preregistrations. No transfer of the older procedure's power estimate is claimed."
+}

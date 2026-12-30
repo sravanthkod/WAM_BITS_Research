@@ -1,0 +1,146 @@
+{
+  "selected": {
+    "motion": 1.0,
+    "velocity": 0.5,
+    "ratios": [
+      4.508887870567817,
+      1.5837837318191876,
+      0.8292175396291848,
+      1.2935875958502667
+    ],
+    "worst_ratio": 4.508887870567817,
+    "mean_ratio": 2.053869184466614,
+    "rank": 8,
+    "min_validation_motion_fraction": 0.6876239776611328,
+    "motion_eligible": true
+  },
+  "ranking": [
+    {
+      "motion": 1.0,
+      "velocity": 0.5,
+      "ratios": [
+        4.508887870567817,
+        1.5837837318191876,
+        0.8292175396291848,
+        1.2935875958502667
+      ],
+      "worst_ratio": 4.508887870567817,
+      "mean_ratio": 2.053869184466614,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.6876239776611328,
+      "motion_eligible": true
+    },
+    {
+      "motion": 1.0,
+      "velocity": 0.1,
+      "ratios": [
+        5.157450517691169,
+        1.9353098300767417,
+        0.8727625861391566,
+        1.5226169228326702
+      ],
+      "worst_ratio": 5.157450517691169,
+      "mean_ratio": 2.3720349641849343,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7013327479362488,
+      "motion_eligible": true
+    },
+    {
+      "motion": 1.0,
+      "velocity": 1.0,
+      "ratios": [
+        6.0737074459161775,
+        2.0661903090909206,
+        1.130892087765487,
+        1.7645579538345884
+      ],
+      "worst_ratio": 6.0737074459161775,
+      "mean_ratio": 2.7588369491517932,
+      "rank": 8,
+      "min_validation_motion_fraction": 0.7013327479362488,
+      "motion_eligible": true
+    }
+  ],
+  "validation_videos": [
+    "bear",
+    "crossing",
+    "drift-turn",
+    "elephant",
+    "lucia",
+    "miami-surf",
+    "scooter-gray",
+    "snowboard",
+    "soccerball",
+    "tractor-sand"
+  ],
+  "ratio_order": [
+    "copy_feature",
+    "copy_position",
+    "no_straightening_feature",
+    "no_straightening_position"
+  ],
+  "validation_clips": 61,
+  "steps": 2500,
+  "runs": [
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/invariant-11",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/invariant-22",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/invariant-33",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/invariant-44"
+  ],
+  "train_videos": [
+    "bmx-bumps",
+    "boxing-fisheye",
+    "bus",
+    "car-turn",
+    "cat-girl",
+    "color-run",
+    "dance-jump",
+    "dancing",
+    "disc-jockey",
+    "dog-agility",
+    "dog-gooses",
+    "dogs-scale",
+    "flamingo",
+    "hike",
+    "hockey",
+    "horsejump-low",
+    "kite-walk",
+    "koala",
+    "lady-running",
+    "lindy-hop",
+    "longboard",
+    "mallard-fly",
+    "mallard-water",
+    "motocross-bumps",
+    "night-race",
+    "paragliding",
+    "planes-water",
+    "rallye",
+    "rollerblade",
+    "sheep",
+    "skate-park",
+    "stroller",
+    "stunt",
+    "surf",
+    "tennis",
+    "train",
+    "tuk-tuk",
+    "upside-down",
+    "varanus-cage",
+    "walking"
+  ],
+  "probe_videos": [
+    "boat",
+    "breakdance-flare",
+    "classic-car",
+    "drone",
+    "kid-football",
+    "motorbike",
+    "rhino",
+    "schoolgirls",
+    "scooter-board",
+    "swing"
+  ],
+  "train_motion_floor": 0.65,
+  "eval_motion_floor": 0.5
+}

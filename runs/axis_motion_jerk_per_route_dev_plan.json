@@ -1,0 +1,24 @@
+{
+  "locked_recipe": "runs/axis_motion_selection.json",
+  "first_seed": 30901,
+  "last_seed_inclusive": 30932,
+  "gpu_limit": 4,
+  "training": {
+    "development_features": "runs/davis2_dev_vjepa",
+    "global_motion_weight": 1,
+    "routed_motion_weight_both_arms": 48,
+    "calibrate_routed_motion": true,
+    "shared_anchor_updates": 2500,
+    "paired_updates": 1500,
+    "paired_learning_rate": 0.0005,
+    "relative_anchor_weight": 3,
+    "per_route_anchor_weight": 3,
+    "adapt_warm_operator": true,
+    "forecast_guard": true
+  },
+  "candidates": {
+    "jerk-32": {"velocity": 32, "observed_only": false, "high_frequency_straightening": true}
+  },
+  "procedure": "Retain the locked weight-32 recipe, adding a training-only penalty in both final arms for observed decoded RMS below the fixed shared anchor on each routed clip-axis. Normalize each shortfall by the larger of its anchor RMS and one quarter of its teacher RMS; average squared positive shortfalls over active routes. This supplements the pooled relative drift penalty without selecting or reusing seeds from prior runs. Final checkpoints only.",
+  "eligibility": "Require all 32 fresh pairs to clear the unchanged per-seed motion and geometry gates, unchanged mean geometry gates, and strictly lower mean frame-12 feature MAE and position error versus the matched ablation. Only preregister LaSOT for a qualifying candidate. Do not extract or score holdout features during development."
+}

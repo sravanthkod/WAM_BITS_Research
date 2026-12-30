@@ -1,0 +1,93 @@
+{
+  "selected": {
+    "motion": 1.0,
+    "curvature": 0.1,
+    "ratios": [
+      0.9983656528934923,
+      0.9904014674212978,
+      1.0007755130848135,
+      1.000348905948389
+    ],
+    "worst_ratio": 1.0007755130848135,
+    "mean_ratio": 0.9974728848369981,
+    "rank": 8
+  },
+  "ranking": [
+    {
+      "motion": 1.0,
+      "curvature": 0.1,
+      "ratios": [
+        0.9983656528934923,
+        0.9904014674212978,
+        1.0007755130848135,
+        1.000348905948389
+      ],
+      "worst_ratio": 1.0007755130848135,
+      "mean_ratio": 0.9974728848369981,
+      "rank": 8
+    },
+    {
+      "motion": 1.0,
+      "curvature": 0.1,
+      "ratios": [
+        0.9985679815188909,
+        0.99470816957332,
+        1.0006106609160954,
+        1.0007947215460093
+      ],
+      "worst_ratio": 1.0007947215460093,
+      "mean_ratio": 0.9986703833885789,
+      "rank": 4
+    },
+    {
+      "motion": 1.0,
+      "curvature": 0.5,
+      "ratios": [
+        1.0007002171716457,
+        0.9987365989040801,
+        0.9949837448240971,
+        1.0036441155856302
+      ],
+      "worst_ratio": 1.0036441155856302,
+      "mean_ratio": 0.9995161691213632,
+      "rank": 4
+    },
+    {
+      "motion": 1.0,
+      "curvature": 0.5,
+      "ratios": [
+        1.0004445488043734,
+        0.9972777767720817,
+        0.9946369351426678,
+        1.0089741261132168
+      ],
+      "worst_ratio": 1.0089741261132168,
+      "mean_ratio": 1.0003333467080848,
+      "rank": 8
+    }
+  ],
+  "validation_videos": [
+    "basketball",
+    "fernando",
+    "fish1",
+    "gymnastics1",
+    "iceskater2",
+    "road",
+    "soccer1",
+    "zebrafish1"
+  ],
+  "ratio_order": [
+    "copy_feature",
+    "copy_position",
+    "no_curvature_feature",
+    "no_curvature_position"
+  ],
+  "validation_clips": 462,
+  "steps": 2500,
+  "runs": [
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/level1-11",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/level1-22",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/level1-33",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/level1-44"
+  ]
+}

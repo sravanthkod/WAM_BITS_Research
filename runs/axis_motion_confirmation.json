@@ -1,0 +1,59 @@
+{
+  "plan": "runs/axis_motion_confirmation_plan.json",
+  "test_report": "runs/axis_motion_lt_test.json",
+  "test_videos": 31,
+  "test_clips": 4761,
+  "gates": {
+    "enough_videos": true,
+    "whole_trajectory_motion": true,
+    "whole_trajectory_geometry": true,
+    "routed_motion_and_geometry": true
+  },
+  "comparisons": {
+    "same-representation copy-last": {
+      "feature_mae": {
+        "straightened": 1.2607476264238358,
+        "baseline": 1.2842530122687739,
+        "paired_difference": -0.023505385844938217,
+        "interval": [
+          -0.030155702812537072,
+          -0.016965238810066254
+        ],
+        "videos_improved": 31
+      },
+      "position_px": {
+        "straightened": 8.140881811418842,
+        "baseline": 8.249179682423991,
+        "paired_difference": -0.10829787100515058,
+        "interval": [
+          -0.1658219894093852,
+          -0.05272221800781071
+        ],
+        "videos_improved": 31
+      }
+    },
+    "matched Level 1 without straightening": {
+      "feature_mae": {
+        "straightened": 1.2607476264238358,
+        "baseline": 1.2694578540901984,
+        "paired_difference": -0.00871022766636264,
+        "interval": [
+          -0.035199574188840003,
+          0.01771329139028824
+        ],
+        "videos_improved": 19
+      },
+      "position_px": {
+        "straightened": 8.140881811418842,
+        "baseline": 8.188573668079991,
+        "paired_difference": -0.047691856661150535,
+        "interval": [
+          -0.270009075057122,
+          0.14224876074060308
+        ],
+        "videos_improved": 20
+      }
+    }
+  },
+  "success": false
+}

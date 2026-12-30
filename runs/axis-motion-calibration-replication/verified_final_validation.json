@@ -1,0 +1,29 @@
+{
+  "verified_pairs": 384,
+  "holdout_scoring_allowed": false,
+  "per_seed_failures": {
+    "routed_motion": [
+      20008,
+      20140,
+      20295,
+      20296
+    ],
+    "overall_motion": [],
+    "routed_geometry": [],
+    "overall_geometry": [],
+    "no_routed_directions": []
+  },
+  "worst_routed_motion_seed": 20008,
+  "minimum_routed_motion_fraction": 0.3742183433245465,
+  "cpu_replay_routed_motion_fraction": 0.37421848868068297,
+  "mean_routed_velocity_ratio": 0.4490780830417941,
+  "max_routed_velocity_ratio": 0.9738635234917319,
+  "frame12_validation_straightened": [
+    1.4152230825119962,
+    7.2068903785043705
+  ],
+  "frame12_validation_matched": [
+    1.4030381135176868,
+    7.178632158072045
+  ]
+}

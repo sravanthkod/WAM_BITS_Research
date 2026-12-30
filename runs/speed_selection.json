@@ -1,0 +1,135 @@
+{
+  "selected": {
+    "motion": 1.0,
+    "velocity": 1.0,
+    "ratios": [
+      1.0000889518211586,
+      1.000078980244347,
+      0.968863243811636,
+      0.9952710933079179
+    ],
+    "worst_ratio": 1.0000889518211586,
+    "mean_ratio": 0.9910755672962649,
+    "rank": 8
+  },
+  "ranking": [
+    {
+      "motion": 1.0,
+      "velocity": 1.0,
+      "ratios": [
+        1.0000889518211586,
+        1.000078980244347,
+        0.968863243811636,
+        0.9952710933079179
+      ],
+      "worst_ratio": 1.0000889518211586,
+      "mean_ratio": 0.9910755672962649,
+      "rank": 8
+    },
+    {
+      "motion": 1.0,
+      "velocity": 0.5,
+      "ratios": [
+        1.0002249542742692,
+        1.000124778519404,
+        0.9688455849311807,
+        0.9953196447055261
+      ],
+      "worst_ratio": 1.0002249542742692,
+      "mean_ratio": 0.991128740607595,
+      "rank": 8
+    },
+    {
+      "motion": 1.0,
+      "velocity": 0.1,
+      "ratios": [
+        1.0042883322600242,
+        0.9975380468450904,
+        0.9804463289617358,
+        0.9966973474505568
+      ],
+      "worst_ratio": 1.0042883322600242,
+      "mean_ratio": 0.9947425138793518,
+      "rank": 8
+    }
+  ],
+  "validation_videos": [
+    "bear",
+    "crossing",
+    "drift-turn",
+    "elephant",
+    "lucia",
+    "miami-surf",
+    "scooter-gray",
+    "snowboard",
+    "soccerball",
+    "tractor-sand"
+  ],
+  "ratio_order": [
+    "copy_feature",
+    "copy_position",
+    "no_straightening_feature",
+    "no_straightening_position"
+  ],
+  "validation_clips": 48,
+  "steps": 2500,
+  "runs": [
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/speed-11",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/speed-22",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/speed-33",
+    "/home/sravanth/work/research/COLM_2027/WAM_BITS_Research/runs/speed-44"
+  ],
+  "train_videos": [
+    "bmx-bumps",
+    "boxing-fisheye",
+    "bus",
+    "car-turn",
+    "cat-girl",
+    "color-run",
+    "dance-jump",
+    "dancing",
+    "disc-jockey",
+    "dog-gooses",
+    "dogs-scale",
+    "flamingo",
+    "hike",
+    "hockey",
+    "horsejump-low",
+    "kite-walk",
+    "koala",
+    "lady-running",
+    "lindy-hop",
+    "longboard",
+    "mallard-fly",
+    "mallard-water",
+    "motocross-bumps",
+    "night-race",
+    "paragliding",
+    "planes-water",
+    "rallye",
+    "rollerblade",
+    "sheep",
+    "skate-park",
+    "stroller",
+    "stunt",
+    "surf",
+    "tennis",
+    "train",
+    "tuk-tuk",
+    "upside-down",
+    "varanus-cage",
+    "walking"
+  ],
+  "probe_videos": [
+    "boat",
+    "breakdance-flare",
+    "classic-car",
+    "drone",
+    "kid-football",
+    "motorbike",
+    "rhino",
+    "schoolgirls",
+    "scooter-board",
+    "swing"
+  ]
+}

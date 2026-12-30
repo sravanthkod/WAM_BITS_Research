@@ -1,0 +1,527 @@
+{
+  "registered_pairs": 384,
+  "verified_pairs": 64,
+  "irreversible_per_seed_gate_failure": false,
+  "failed_pairs": [],
+  "cpu_replay_seed": 40002,
+  "cpu_replay_routed_motion_ratio": 0.5076252006767636,
+  "cpu_replay_absolute_routed_motion": {
+    "matched": 0.47617581486701965,
+    "jerk-32": 0.2417188435792923
+  },
+  "holdout_scoring_allowed": false,
+  "records": [
+    {
+      "seed": 40001,
+      "routed_motion_ratio": 0.7942049390163108,
+      "overall_motion_fraction": 1.503617525100708,
+      "overall_velocity_ratio": 0.6580319986730349,
+      "routed_velocity_ratio": 0.7001228615002089,
+      "failed_gates": []
+    },
+    {
+      "seed": 40002,
+      "routed_motion_ratio": 0.5076251067965577,
+      "overall_motion_fraction": 1.6781634092330933,
+      "overall_velocity_ratio": 0.5974163640854044,
+      "routed_velocity_ratio": 0.6613398072032255,
+      "failed_gates": []
+    },
+    {
+      "seed": 40003,
+      "routed_motion_ratio": 0.6223965883865126,
+      "overall_motion_fraction": 1.4027868509292603,
+      "overall_velocity_ratio": 0.783775947597605,
+      "routed_velocity_ratio": 0.7292358616727943,
+      "failed_gates": []
+    },
+    {
+      "seed": 40004,
+      "routed_motion_ratio": 0.8297848925199165,
+      "overall_motion_fraction": 1.4954888820648193,
+      "overall_velocity_ratio": 0.6658162201437952,
+      "routed_velocity_ratio": 0.6949597603648422,
+      "failed_gates": []
+    },
+    {
+      "seed": 40005,
+      "routed_motion_ratio": 0.8189477398914646,
+      "overall_motion_fraction": 1.3946683406829834,
+      "overall_velocity_ratio": 0.7290419481413697,
+      "routed_velocity_ratio": 0.7628362225259798,
+      "failed_gates": []
+    },
+    {
+      "seed": 40006,
+      "routed_motion_ratio": 0.8596450874326476,
+      "overall_motion_fraction": 1.5269734859466553,
+      "overall_velocity_ratio": 0.6547382284516565,
+      "routed_velocity_ratio": 0.7446941126296354,
+      "failed_gates": []
+    },
+    {
+      "seed": 40007,
+      "routed_motion_ratio": 0.6024012582744559,
+      "overall_motion_fraction": 1.3251539468765259,
+      "overall_velocity_ratio": 0.6062678625082191,
+      "routed_velocity_ratio": 0.5980320578162893,
+      "failed_gates": []
+    },
+    {
+      "seed": 40008,
+      "routed_motion_ratio": 0.6809895794398195,
+      "overall_motion_fraction": 1.307852864265442,
+      "overall_velocity_ratio": 0.7545340446805477,
+      "routed_velocity_ratio": 0.8180312631551497,
+      "failed_gates": []
+    },
+    {
+      "seed": 40009,
+      "routed_motion_ratio": 0.6650504386812507,
+      "overall_motion_fraction": 1.2902872562408447,
+      "overall_velocity_ratio": 0.581010520222614,
+      "routed_velocity_ratio": 0.6127748643058125,
+      "failed_gates": []
+    },
+    {
+      "seed": 40010,
+      "routed_motion_ratio": 0.7918844240573103,
+      "overall_motion_fraction": 1.4126826524734497,
+      "overall_velocity_ratio": 0.3934972754269567,
+      "routed_velocity_ratio": 0.4667860596061143,
+      "failed_gates": []
+    },
+    {
+      "seed": 40011,
+      "routed_motion_ratio": 0.6602563567837707,
+      "overall_motion_fraction": 1.5747781991958618,
+      "overall_velocity_ratio": 0.7181092626028182,
+      "routed_velocity_ratio": 0.7037660620452146,
+      "failed_gates": []
+    },
+    {
+      "seed": 40012,
+      "routed_motion_ratio": 0.8532199308885678,
+      "overall_motion_fraction": 1.822574496269226,
+      "overall_velocity_ratio": 0.5945489701482652,
+      "routed_velocity_ratio": 0.6979388084349619,
+      "failed_gates": []
+    },
+    {
+      "seed": 40013,
+      "routed_motion_ratio": 0.8901057482727522,
+      "overall_motion_fraction": 1.6797653436660767,
+      "overall_velocity_ratio": 0.8108130346813611,
+      "routed_velocity_ratio": 0.7235070769327537,
+      "failed_gates": []
+    },
+    {
+      "seed": 40014,
+      "routed_motion_ratio": 0.8475921917291714,
+      "overall_motion_fraction": 1.6296415328979492,
+      "overall_velocity_ratio": 0.688674355603345,
+      "routed_velocity_ratio": 0.6755808834668379,
+      "failed_gates": []
+    },
+    {
+      "seed": 40015,
+      "routed_motion_ratio": 0.6695650002635689,
+      "overall_motion_fraction": 1.421579122543335,
+      "overall_velocity_ratio": 0.6551711582879342,
+      "routed_velocity_ratio": 0.6008426116762607,
+      "failed_gates": []
+    },
+    {
+      "seed": 40016,
+      "routed_motion_ratio": 1.0394192079356663,
+      "overall_motion_fraction": 2.038831949234009,
+      "overall_velocity_ratio": 0.658521969753929,
+      "routed_velocity_ratio": 0.593580272790011,
+      "failed_gates": []
+    },
+    {
+      "seed": 40017,
+      "routed_motion_ratio": 0.7748744846875635,
+      "overall_motion_fraction": 1.1695607900619507,
+      "overall_velocity_ratio": 0.7924817522546223,
+      "routed_velocity_ratio": 0.7350723831262779,
+      "failed_gates": []
+    },
+    {
+      "seed": 40018,
+      "routed_motion_ratio": 0.7686816115454422,
+      "overall_motion_fraction": 0.9726539254188538,
+      "overall_velocity_ratio": 0.5343160303443326,
+      "routed_velocity_ratio": 0.5966998332329876,
+      "failed_gates": []
+    },
+    {
+      "seed": 40019,
+      "routed_motion_ratio": 0.7243312828196101,
+      "overall_motion_fraction": 1.4232885837554932,
+      "overall_velocity_ratio": 0.7572540868365701,
+      "routed_velocity_ratio": 0.6559680975915183,
+      "failed_gates": []
+    },
+    {
+      "seed": 40020,
+      "routed_motion_ratio": 0.8550846933073222,
+      "overall_motion_fraction": 1.3631248474121094,
+      "overall_velocity_ratio": 0.8197845178916161,
+      "routed_velocity_ratio": 0.804975335858812,
+      "failed_gates": []
+    },
+    {
+      "seed": 40021,
+      "routed_motion_ratio": 0.8816850157427341,
+      "overall_motion_fraction": 1.6234687566757202,
+      "overall_velocity_ratio": 0.7035975842438944,
+      "routed_velocity_ratio": 0.6786815771521846,
+      "failed_gates": []
+    },
+    {
+      "seed": 40022,
+      "routed_motion_ratio": 0.824815844458924,
+      "overall_motion_fraction": 1.5554401874542236,
+      "overall_velocity_ratio": 0.4984488616427997,
+      "routed_velocity_ratio": 0.573250759838053,
+      "failed_gates": []
+    },
+    {
+      "seed": 40023,
+      "routed_motion_ratio": 0.8210408678643049,
+      "overall_motion_fraction": 1.3881804943084717,
+      "overall_velocity_ratio": 0.738542766392492,
+      "routed_velocity_ratio": 0.7627625451612001,
+      "failed_gates": []
+    },
+    {
+      "seed": 40024,
+      "routed_motion_ratio": 0.8557591148878315,
+      "overall_motion_fraction": 1.2135720252990723,
+      "overall_velocity_ratio": 0.7187426241546964,
+      "routed_velocity_ratio": 0.7272304043833199,
+      "failed_gates": []
+    },
+    {
+      "seed": 40025,
+      "routed_motion_ratio": 0.9770927987528378,
+      "overall_motion_fraction": 1.4763964414596558,
+      "overall_velocity_ratio": 0.6997105445055598,
+      "routed_velocity_ratio": 0.7374676604170373,
+      "failed_gates": []
+    },
+    {
+      "seed": 40026,
+      "routed_motion_ratio": 0.8298175775521147,
+      "overall_motion_fraction": 1.6572930812835693,
+      "overall_velocity_ratio": 0.8597202324019662,
+      "routed_velocity_ratio": 0.8243015507927547,
+      "failed_gates": []
+    },
+    {
+      "seed": 40027,
+      "routed_motion_ratio": 0.6703026870545535,
+      "overall_motion_fraction": 1.3317697048187256,
+      "overall_velocity_ratio": 0.6328357025993289,
+      "routed_velocity_ratio": 0.683481108651195,
+      "failed_gates": []
+    },
+    {
+      "seed": 40028,
+      "routed_motion_ratio": 1.1425707696340583,
+      "overall_motion_fraction": 1.9019601345062256,
+      "overall_velocity_ratio": 0.7794578851889686,
+      "routed_velocity_ratio": 0.763483258415455,
+      "failed_gates": []
+    },
+    {
+      "seed": 40029,
+      "routed_motion_ratio": 0.8800786063587897,
+      "overall_motion_fraction": 1.8106834888458252,
+      "overall_velocity_ratio": 0.6930946565723439,
+      "routed_velocity_ratio": 0.6654151464848331,
+      "failed_gates": []
+    },
+    {
+      "seed": 40030,
+      "routed_motion_ratio": 1.0005432747271317,
+      "overall_motion_fraction": 1.319157600402832,
+      "overall_velocity_ratio": 0.41733156065309157,
+      "routed_velocity_ratio": 0.5200254037346089,
+      "failed_gates": []
+    },
+    {
+      "seed": 40031,
+      "routed_motion_ratio": 1.0480944164370785,
+      "overall_motion_fraction": 1.2276911735534668,
+      "overall_velocity_ratio": 0.6358221077468637,
+      "routed_velocity_ratio": 0.6965882843437184,
+      "failed_gates": []
+    },
+    {
+      "seed": 40032,
+      "routed_motion_ratio": 0.6381614933047007,
+      "overall_motion_fraction": 1.4947978258132935,
+      "overall_velocity_ratio": 0.5187906869253852,
+      "routed_velocity_ratio": 0.47216023397568496,
+      "failed_gates": []
+    },
+    {
+      "seed": 40033,
+      "routed_motion_ratio": 0.9498199678780531,
+      "overall_motion_fraction": 1.4582303762435913,
+      "overall_velocity_ratio": 0.8013068011513957,
+      "routed_velocity_ratio": 0.718748331418886,
+      "failed_gates": []
+    },
+    {
+      "seed": 40034,
+      "routed_motion_ratio": 0.8582652102687831,
+      "overall_motion_fraction": 1.2182155847549438,
+      "overall_velocity_ratio": 0.6362147304745893,
+      "routed_velocity_ratio": 0.6948272094172411,
+      "failed_gates": []
+    },
+    {
+      "seed": 40035,
+      "routed_motion_ratio": 0.7062761562044406,
+      "overall_motion_fraction": 1.096423625946045,
+      "overall_velocity_ratio": 0.42550350920254965,
+      "routed_velocity_ratio": 0.48817331288687915,
+      "failed_gates": []
+    },
+    {
+      "seed": 40036,
+      "routed_motion_ratio": 0.8449253708570357,
+      "overall_motion_fraction": 1.4233829975128174,
+      "overall_velocity_ratio": 0.5269887120737485,
+      "routed_velocity_ratio": 0.6138414453904765,
+      "failed_gates": []
+    },
+    {
+      "seed": 40037,
+      "routed_motion_ratio": 0.7119755618090455,
+      "overall_motion_fraction": 1.4008830785751343,
+      "overall_velocity_ratio": 0.49470543442719783,
+      "routed_velocity_ratio": 0.5701643499135798,
+      "failed_gates": []
+    },
+    {
+      "seed": 40038,
+      "routed_motion_ratio": 0.8852481390469981,
+      "overall_motion_fraction": 1.4792845249176025,
+      "overall_velocity_ratio": 0.5675502823798634,
+      "routed_velocity_ratio": 0.5515293436418423,
+      "failed_gates": []
+    },
+    {
+      "seed": 40039,
+      "routed_motion_ratio": 1.1546608933046414,
+      "overall_motion_fraction": 1.5402134656906128,
+      "overall_velocity_ratio": 0.7332997653982622,
+      "routed_velocity_ratio": 0.7670044064256616,
+      "failed_gates": []
+    },
+    {
+      "seed": 40040,
+      "routed_motion_ratio": 0.6522047855245281,
+      "overall_motion_fraction": 1.3240669965744019,
+      "overall_velocity_ratio": 0.8908489372573011,
+      "routed_velocity_ratio": 0.8083134863782574,
+      "failed_gates": []
+    },
+    {
+      "seed": 40041,
+      "routed_motion_ratio": 0.8329379212637897,
+      "overall_motion_fraction": 1.3704099655151367,
+      "overall_velocity_ratio": 0.7427174733815125,
+      "routed_velocity_ratio": 0.7595106110489577,
+      "failed_gates": []
+    },
+    {
+      "seed": 40044,
+      "routed_motion_ratio": 0.9946685581996555,
+      "overall_motion_fraction": 1.5208165645599365,
+      "overall_velocity_ratio": 0.8474340525739282,
+      "routed_velocity_ratio": 0.8347295608814993,
+      "failed_gates": []
+    },
+    {
+      "seed": 40042,
+      "routed_motion_ratio": 0.855226400459697,
+      "overall_motion_fraction": 1.3051129579544067,
+      "overall_velocity_ratio": 0.681993681807837,
+      "routed_velocity_ratio": 0.6085474578350883,
+      "failed_gates": []
+    },
+    {
+      "seed": 40043,
+      "routed_motion_ratio": 0.7665776101754498,
+      "overall_motion_fraction": 1.5266724824905396,
+      "overall_velocity_ratio": 0.7873188902500893,
+      "routed_velocity_ratio": 0.800949679282561,
+      "failed_gates": []
+    },
+    {
+      "seed": 40045,
+      "routed_motion_ratio": 0.72508128028011,
+      "overall_motion_fraction": 1.7291325330734253,
+      "overall_velocity_ratio": 0.7256308398137602,
+      "routed_velocity_ratio": 0.7288120245675053,
+      "failed_gates": []
+    },
+    {
+      "seed": 40048,
+      "routed_motion_ratio": 0.8441651685339304,
+      "overall_motion_fraction": 1.7912704944610596,
+      "overall_velocity_ratio": 0.651753096170365,
+      "routed_velocity_ratio": 0.6946556008818998,
+      "failed_gates": []
+    },
+    {
+      "seed": 40047,
+      "routed_motion_ratio": 0.940315420475143,
+      "overall_motion_fraction": 1.5227323770523071,
+      "overall_velocity_ratio": 0.8620065965758049,
+      "routed_velocity_ratio": 0.8415488660257943,
+      "failed_gates": []
+    },
+    {
+      "seed": 40046,
+      "routed_motion_ratio": 0.8361804025820108,
+      "overall_motion_fraction": 1.298501968383789,
+      "overall_velocity_ratio": 0.7193284653516118,
+      "routed_velocity_ratio": 0.7707680245651098,
+      "failed_gates": []
+    },
+    {
+      "seed": 40049,
+      "routed_motion_ratio": 0.7879475298434769,
+      "overall_motion_fraction": 1.0371800661087036,
+      "overall_velocity_ratio": 0.6323632972890647,
+      "routed_velocity_ratio": 0.649324704925697,
+      "failed_gates": []
+    },
+    {
+      "seed": 40052,
+      "routed_motion_ratio": 0.7326479169656096,
+      "overall_motion_fraction": 1.5992735624313354,
+      "overall_velocity_ratio": 0.6440274326706654,
+      "routed_velocity_ratio": 0.6785185848346942,
+      "failed_gates": []
+    },
+    {
+      "seed": 40051,
+      "routed_motion_ratio": 0.614273595091288,
+      "overall_motion_fraction": 1.5368798971176147,
+      "overall_velocity_ratio": 0.7999042230250578,
+      "routed_velocity_ratio": 0.7284797162155539,
+      "failed_gates": []
+    },
+    {
+      "seed": 40050,
+      "routed_motion_ratio": 1.0044952793915503,
+      "overall_motion_fraction": 1.3424094915390015,
+      "overall_velocity_ratio": 0.6878714344383869,
+      "routed_velocity_ratio": 0.6841143320772142,
+      "failed_gates": []
+    },
+    {
+      "seed": 40053,
+      "routed_motion_ratio": 0.882753282674916,
+      "overall_motion_fraction": 1.2115181684494019,
+      "overall_velocity_ratio": 0.5778544285507008,
+      "routed_velocity_ratio": 0.6147221651603737,
+      "failed_gates": []
+    },
+    {
+      "seed": 40056,
+      "routed_motion_ratio": 0.7418043163137825,
+      "overall_motion_fraction": 1.1730237007141113,
+      "overall_velocity_ratio": 0.5471081023164063,
+      "routed_velocity_ratio": 0.517918442653494,
+      "failed_gates": []
+    },
+    {
+      "seed": 40055,
+      "routed_motion_ratio": 0.7998570974331468,
+      "overall_motion_fraction": 1.7526966333389282,
+      "overall_velocity_ratio": 0.5718596697797932,
+      "routed_velocity_ratio": 0.5660560038635223,
+      "failed_gates": []
+    },
+    {
+      "seed": 40054,
+      "routed_motion_ratio": 0.7637598728709287,
+      "overall_motion_fraction": 1.504789113998413,
+      "overall_velocity_ratio": 0.5055012822008611,
+      "routed_velocity_ratio": 0.5196976117283181,
+      "failed_gates": []
+    },
+    {
+      "seed": 40057,
+      "routed_motion_ratio": 1.095465133842806,
+      "overall_motion_fraction": 1.5646716356277466,
+      "overall_velocity_ratio": 0.7933740523647539,
+      "routed_velocity_ratio": 0.6972599683743405,
+      "failed_gates": []
+    },
+    {
+      "seed": 40059,
+      "routed_motion_ratio": 0.832546960726387,
+      "overall_motion_fraction": 1.5728815793991089,
+      "overall_velocity_ratio": 0.7627955101397025,
+      "routed_velocity_ratio": 0.7474461829364382,
+      "failed_gates": []
+    },
+    {
+      "seed": 40060,
+      "routed_motion_ratio": 0.7063344014729759,
+      "overall_motion_fraction": 1.2748937606811523,
+      "overall_velocity_ratio": 0.5522874513979268,
+      "routed_velocity_ratio": 0.5855610584881721,
+      "failed_gates": []
+    },
+    {
+      "seed": 40058,
+      "routed_motion_ratio": 0.8102923090426913,
+      "overall_motion_fraction": 1.4931974411010742,
+      "overall_velocity_ratio": 0.6245570650049413,
+      "routed_velocity_ratio": 0.6327019221668049,
+      "failed_gates": []
+    },
+    {
+      "seed": 40061,
+      "routed_motion_ratio": 0.7815593060737912,
+      "overall_motion_fraction": 1.4910446405410767,
+      "overall_velocity_ratio": 0.7940150905856134,
+      "routed_velocity_ratio": 0.908131060375871,
+      "failed_gates": []
+    },
+    {
+      "seed": 40063,
+      "routed_motion_ratio": 0.9363850590754602,
+      "overall_motion_fraction": 1.862079381942749,
+      "overall_velocity_ratio": 0.9043438121656533,
+      "routed_velocity_ratio": 0.9722860986799141,
+      "failed_gates": []
+    },
+    {
+      "seed": 40064,
+      "routed_motion_ratio": 0.8683423077332884,
+      "overall_motion_fraction": 1.6873548030853271,
+      "overall_velocity_ratio": 0.7553522591703075,
+      "routed_velocity_ratio": 0.6862306089322082,
+      "failed_gates": []
+    },
+    {
+      "seed": 40062,
+      "routed_motion_ratio": 0.976088910940815,
+      "overall_motion_fraction": 1.6123409271240234,
+      "overall_velocity_ratio": 0.8283380015774732,
+      "routed_velocity_ratio": 0.7011120935681382,
+      "failed_gates": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "completed_before_resume": 114,
+  "completed_at_recovery_audit": 118,
+  "reused_warm_start_seeds": [
+    10111,
+    10117,
+    10118,
+    10120
+  ],
+  "reused_completed_ablation_seed": 10117,
+  "archived_training_source_sha256": "4b078e01cd072b8d67cdc7bd6be07af750bcfe2cd38243660d01a5f7081fd031",
+  "holdout_scoring_allowed": false
+}
